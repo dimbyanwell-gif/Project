@@ -38,7 +38,7 @@ Tu retrouveras ici une sélection de mes réalisations : projets scolaires, pers
 ### 4. ATM – Distributeur bancaire 👤 *Projet personnel*
 - **Description :** Simulation du fonctionnement d'un distributeur automatique bancaire et de ses principales opérations.
 - **Technologies :** Python
-- **Repository :** [Voir le projet](https://github.com/TON-PSEUDO/atm)
+- **Repository :** [Voir le projet](https://github.com/dimbyanwell-gif/Project_ATM.git)
 
 ### 5. Payroll System 💼 *Projet de stage – CIEL Textile*
 - **Description :** Application de gestion de la paie réalisée pendant un stage de six semaines au service informatique de CIEL Textile (Floréal), dans un environnement Oracle.
