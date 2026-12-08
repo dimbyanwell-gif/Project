@@ -1,4 +1,4 @@
-# 🚀 Mes projets – Portfolio Développeur
+#  Mes projets – Portfolio Développeur
 
 Bienvenue sur mon espace GitHub !
 
@@ -7,9 +7,9 @@ Tu retrouveras ici une sélection de mes réalisations : projets scolaires, pers
 
 ---
 
-## 💻 Mes projets
+##  Mes projets
 
-### 1. SuperCar – Site de concessionnaire 🎓 *Projet scolaire (BTS SIO SLAM)*
+### 1. SuperCar – Site de concessionnaire  *Projet scolaire (BTS SIO SLAM)*
 - **Description :** Site web dynamique pour une société mauricienne de vente de véhicules neufs et reconditionnés : galerie filtrable par marque, demandes d'essai en ligne et espace d'administration.
 - **Fonctionnalités :**
   - Galerie de véhicules et fiche détaillée de chaque voiture
@@ -19,7 +19,7 @@ Tu retrouveras ici une sélection de mes réalisations : projets scolaires, pers
 - **Technologies :** PHP, MySQL / MariaDB, HTML, CSS, JavaScript
 - **Repository :** [Voir le projet](https://github.com/dimbyanwell-gif/Project_1-SUPERCAR.git)
 
-### 2. VMS – Voucher Management System 🎓 *Projet scolaire*
+### 2. VMS – Voucher Management System  *Projet scolaire*
 - **Description :** Application de bureau de gestion des bons cadeaux : workflow d'approbation, vouchers avec QR code et utilisation sécurisée en magasin.
 - **Fonctionnalités :**
   - Architecture MVC avec interfaces FXML
@@ -28,12 +28,12 @@ Tu retrouveras ici une sélection de mes réalisations : projets scolaires, pers
   - Prévention de la double utilisation et historique complet
   - Gestion des rôles et tableau de bord
 - **Technologies :** Java (JavaFX 17), PostgreSQL, MVC
-- **Repository :** [Voir le projet](https://github.com/TON-PSEUDO/vms)
+- **Repository :** [Voir le projet]()
 
 ### 3. Calculateur de gains en Trading 👤 *Projet personnel*
 - **Description :** Application permettant de calculer et de simuler les gains potentiels d'une opération de trading.
 - **Technologies :** Python
-- **Repository :** [Voir le projet](https://github.com/TON-PSEUDO/trading-calculator)
+- **Repository :** [Voir le projet](https://github.com/dimbyanwell-gif/Project_Trading.git)
 
 ### 4. ATM – Distributeur bancaire 👤 *Projet personnel*
 - **Description :** Simulation du fonctionnement d'un distributeur automatique bancaire et de ses principales opérations.
