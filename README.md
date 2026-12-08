@@ -17,7 +17,7 @@ Tu retrouveras ici une sélection de mes réalisations : projets scolaires, pers
   - Back-office : CRUD des voitures et services, validation ou refus des demandes, statistiques automatiques
   - Sécurité : requêtes préparées, protection XSS, pages admin protégées par session
 - **Technologies :** PHP, MySQL / MariaDB, HTML, CSS, JavaScript
-- **Repository :** [Voir le projet](https://github.com/TON-PSEUDO/supercar)
+- **Repository :** [Voir le projet](https://github.com/dimbyanwell-gif/Project_1-SUPERCAR.git)
 
 ### 2. VMS – Voucher Management System 🎓 *Projet scolaire*
 - **Description :** Application de bureau de gestion des bons cadeaux : workflow d'approbation, vouchers avec QR code et utilisation sécurisée en magasin.
